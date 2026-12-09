@@ -10,7 +10,7 @@ export function Logo({ light = false, className }: { light?: boolean; className?
         width={36}
         height={36}
         decoding="async"
-        className={cn("size-9 shrink-0 rounded-full", light && "ring-1 ring-primary-foreground/25")}
+        className={cn("size-9 shrink-0 rounded-lg", light && "ring-1 ring-primary-foreground/25")}
       />
       <span className="leading-none">
         <span

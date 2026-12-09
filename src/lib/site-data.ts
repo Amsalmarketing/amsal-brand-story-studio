@@ -44,7 +44,8 @@ export const site = {
   name: "AMSAL Marketing",
   tagline: "We Build, Optimize, and Grow E-commerce Brands.",
   footerLine: "AMSAL Marketing — Building better digital experiences for growing brands.",
-  email: "amsalmarketing01@gmail.com",
+  email: "info@amsalm.online",
+  emails: ["info@amsalm.online", "support@amsalm.online", "amsalmarketing01@gmail.com"],
   phone: "+44 7411 345283",
   phoneHref: "tel:+447411345283",
   hours: "Available 24 hours",
@@ -361,8 +362,16 @@ export const projects: Project[] = [
     marketing:
       "A welcome sequence that introduces the range, plus replenishment reminders timed to product use.",
     gallery: [
-      { image: skincareShop, alt: "Sample product page for a serum on a phone for a fictional skincare brand", caption: "Store page" },
-      { image: skincareCampaign, alt: "Sample street poster for the serum launch for a fictional skincare brand", caption: "Campaign visual" },
+      {
+        image: skincareShop,
+        alt: "Sample product page for a serum on a phone for a fictional skincare brand",
+        caption: "Store page",
+      },
+      {
+        image: skincareCampaign,
+        alt: "Sample street poster for the serum launch for a fictional skincare brand",
+        caption: "Campaign visual",
+      },
     ],
     metrics: [
       { label: "Conversion rate", example: "+32%" },
@@ -380,7 +389,8 @@ export const projects: Project[] = [
       "A launch concept pairing a bold storefront with TikTok Shop and creator-led social campaigns.",
     services: ["TikTok Shop Management", "Social Media Marketing", "Shopify Development"],
     image: clothingStore,
-    imageAlt: "Sample online store for a fictional activewear clothing brand, shown on a desktop screen and a phone",
+    imageAlt:
+      "Sample online store for a fictional activewear clothing brand, shown on a desktop screen and a phone",
     challenge:
       "Activewear is a crowded category, and new collections need attention quickly to build momentum.",
     strategy:
@@ -393,8 +403,16 @@ export const projects: Project[] = [
     marketing:
       "Creator collaborations and short-form video supported by paid social, with products available directly in TikTok Shop.",
     gallery: [
-      { image: clothingShop, alt: "Sample product page for leggings on a laptop for a fictional activewear brand", caption: "Store page" },
-      { image: clothingCampaign, alt: "Sample social media story for the new collection on a phone for a fictional activewear brand", caption: "Campaign visual" },
+      {
+        image: clothingShop,
+        alt: "Sample product page for leggings on a laptop for a fictional activewear brand",
+        caption: "Store page",
+      },
+      {
+        image: clothingCampaign,
+        alt: "Sample social media story for the new collection on a phone for a fictional activewear brand",
+        caption: "Campaign visual",
+      },
     ],
     metrics: [
       { label: "Customer engagement", example: "+58%" },
@@ -412,7 +430,8 @@ export const projects: Project[] = [
       "A full-funnel concept covering product pages, email retention, and integrated reporting.",
     services: ["Email Marketing", "Product Listing Optimization", "Platform Integration"],
     image: appliancesStore,
-    imageAlt: "Sample online store for a fictional home appliances brand, shown on a laptop and a phone",
+    imageAlt:
+      "Sample online store for a fictional home appliances brand, shown on a laptop and a phone",
     challenge:
       "Direct-to-consumer brands often grow first-time sales but struggle to bring customers back.",
     strategy:
@@ -424,8 +443,16 @@ export const projects: Project[] = [
     ],
     marketing: "Post-purchase and win-back email flows, supported by a regular newsletter.",
     gallery: [
-      { image: appliancesShop, alt: "Sample product page for a coffee machine on a tablet for a fictional home appliances brand", caption: "Store page" },
-      { image: appliancesCampaign, alt: "Sample welcome email on a laptop and a phone for a fictional home appliances brand", caption: "Campaign visual" },
+      {
+        image: appliancesShop,
+        alt: "Sample product page for a coffee machine on a tablet for a fictional home appliances brand",
+        caption: "Store page",
+      },
+      {
+        image: appliancesCampaign,
+        alt: "Sample welcome email on a laptop and a phone for a fictional home appliances brand",
+        caption: "Campaign visual",
+      },
     ],
     metrics: [
       { label: "Email revenue", example: "+36%" },
@@ -443,7 +470,8 @@ export const projects: Project[] = [
       "A search-led concept that restructures a large outdoor catalog so buyers find the right gear faster.",
     services: ["SEO", "Product Listing Optimization", "Website Design Optimization"],
     image: outdoorStore,
-    imageAlt: "Sample online store for a fictional outdoor gear shop, shown on a laptop and a phone",
+    imageAlt:
+      "Sample online store for a fictional outdoor gear shop, shown on a laptop and a phone",
     challenge:
       "Large technical catalogs are hard to browse, and product pages often miss the terms shoppers search for.",
     strategy:
@@ -456,8 +484,16 @@ export const projects: Project[] = [
     marketing:
       "Buying guides and seasonal content that answer common questions and link to products.",
     gallery: [
-      { image: outdoorShop, alt: "Sample product page for a tent on a phone for a fictional outdoor gear shop", caption: "Store page" },
-      { image: outdoorCampaign, alt: "Sample buying guide article on a laptop for a fictional outdoor gear shop", caption: "Campaign visual" },
+      {
+        image: outdoorShop,
+        alt: "Sample product page for a tent on a phone for a fictional outdoor gear shop",
+        caption: "Store page",
+      },
+      {
+        image: outdoorCampaign,
+        alt: "Sample buying guide article on a laptop for a fictional outdoor gear shop",
+        caption: "Campaign visual",
+      },
     ],
     metrics: [
       { label: "Organic traffic", example: "+67%" },
@@ -475,7 +511,8 @@ export const projects: Project[] = [
       "A refined redesign concept that lets product photography lead and keeps the buying journey short.",
     services: ["Website Design", "Shopify Development", "Platform Integration"],
     image: accessoriesStore,
-    imageAlt: "Sample online store for a fictional watch and accessories label, shown on a tablet and a phone",
+    imageAlt:
+      "Sample online store for a fictional watch and accessories label, shown on a tablet and a phone",
     challenge:
       "Premium accessories need a site that feels as considered as the product, without slowing shoppers down.",
     strategy:
@@ -487,8 +524,16 @@ export const projects: Project[] = [
     ],
     marketing: "Seasonal gifting campaigns coordinated across email and social channels.",
     gallery: [
-      { image: accessoriesShop, alt: "Sample product page for a wristwatch on a phone for a fictional watch and accessories label", caption: "Store page" },
-      { image: accessoriesCampaign, alt: "Sample poster for the gifting collection in a shopping arcade for a fictional watch and accessories label", caption: "Campaign visual" },
+      {
+        image: accessoriesShop,
+        alt: "Sample product page for a wristwatch on a phone for a fictional watch and accessories label",
+        caption: "Store page",
+      },
+      {
+        image: accessoriesCampaign,
+        alt: "Sample poster for the gifting collection in a shopping arcade for a fictional watch and accessories label",
+        caption: "Campaign visual",
+      },
     ],
     metrics: [
       { label: "Conversion rate", example: "+27%" },

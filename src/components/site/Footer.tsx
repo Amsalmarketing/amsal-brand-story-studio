@@ -52,9 +52,13 @@ export function Footer() {
             <ul className="mt-5 space-y-3 text-sm text-primary-foreground/70">
               <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />
-                <a href={`mailto:${site.email}`} className="break-all hover:text-gold">
-                  {site.email}
-                </a>
+                <span className="flex flex-col gap-1.5">
+                  {site.emails.map((email) => (
+                    <a key={email} href={`mailto:${email}`} className="break-all hover:text-gold">
+                      {email}
+                    </a>
+                  ))}
+                </span>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />

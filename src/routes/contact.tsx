@@ -219,7 +219,12 @@ function Contact() {
                     </select>
                   </Field>
                   <Field id="budget" label="Estimated Budget">
-                    <select id="budget" value={values.budget} onChange={set("budget")} className={field}>
+                    <select
+                      id="budget"
+                      value={values.budget}
+                      onChange={set("budget")}
+                      className={field}
+                    >
                       <option value="">Select a range</option>
                       {budgetOptions.map((o) => (
                         <option key={o}>{o}</option>
@@ -298,9 +303,13 @@ function Contact() {
               <ul className="mt-8 space-y-5 text-primary-foreground/80">
                 <li className="flex items-start gap-4">
                   <Mail className="mt-1 size-5 shrink-0 text-gold" aria-hidden="true" />
-                  <a href={`mailto:${site.email}`} className="break-all hover:text-gold">
-                    {site.email}
-                  </a>
+                  <span className="flex flex-col gap-1.5">
+                    {site.emails.map((email) => (
+                      <a key={email} href={`mailto:${email}`} className="break-all hover:text-gold">
+                        {email}
+                      </a>
+                    ))}
+                  </span>
                 </li>
                 <li className="flex items-start gap-4">
                   <Phone className="mt-1 size-5 shrink-0 text-gold" aria-hidden="true" />
