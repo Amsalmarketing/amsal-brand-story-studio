@@ -11,30 +11,30 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import skincareStore from "@/assets/store-skincare.jpg.asset.json";
-import appliancesStore from "@/assets/store-appliances.jpg.asset.json";
-import accessoriesStore from "@/assets/store-accessories.jpg.asset.json";
-import clothingStore from "@/assets/store-clothing.jpg.asset.json";
-import skincareShop from "@/assets/store-skincare-shop.jpg.asset.json";
-import skincareCampaign from "@/assets/store-skincare-campaign.jpg.asset.json";
-import clothingShop from "@/assets/store-clothing-shop.jpg.asset.json";
-import clothingCampaign from "@/assets/store-clothing-campaign.jpg.asset.json";
-import appliancesShop from "@/assets/store-appliances-shop.jpg.asset.json";
-import appliancesCampaign from "@/assets/store-appliances-campaign.jpg.asset.json";
-import outdoorShop from "@/assets/store-outdoor-shop.jpg.asset.json";
-import outdoorCampaign from "@/assets/store-outdoor-campaign.jpg.asset.json";
-import accessoriesShop from "@/assets/store-accessories-shop.jpg.asset.json";
-import accessoriesCampaign from "@/assets/store-accessories-campaign.jpg.asset.json";
-import outdoorStore from "@/assets/store-outdoor.jpg.asset.json";
-import svcShopifyDevelopment from "@/assets/service-shopify-development.jpg.asset.json";
-import svcEmailMarketing from "@/assets/service-email-marketing.jpg.asset.json";
-import svcTiktokShop from "@/assets/service-tiktok-shop.jpg.asset.json";
-import svcWebsiteDesign from "@/assets/service-website-design.jpg.asset.json";
-import svcProductListingOptimization from "@/assets/service-product-listing-optimization.jpg.asset.json";
-import svcSeo from "@/assets/service-seo.jpg.asset.json";
-import svcWebsiteDesignOptimization from "@/assets/service-website-design-optimization.jpg.asset.json";
-import svcPlatformIntegration from "@/assets/service-platform-integration.jpg.asset.json";
-import svcSocialMediaMarketing from "@/assets/service-social-media-marketing.jpg.asset.json";
+import skincareStore from "@/assets/store-skincare.webp";
+import appliancesStore from "@/assets/store-appliances.webp";
+import accessoriesStore from "@/assets/store-accessories.webp";
+import clothingStore from "@/assets/store-clothing.webp";
+import skincareShop from "@/assets/store-skincare-shop.webp";
+import skincareCampaign from "@/assets/store-skincare-visual.webp";
+import clothingShop from "@/assets/store-clothing-shop.webp";
+import clothingCampaign from "@/assets/store-clothing-visual.webp";
+import appliancesShop from "@/assets/store-appliances-shop.webp";
+import appliancesCampaign from "@/assets/store-appliances-visual.webp";
+import outdoorShop from "@/assets/store-outdoor-shop.webp";
+import outdoorCampaign from "@/assets/store-outdoor-visual.webp";
+import accessoriesShop from "@/assets/store-accessories-shop.webp";
+import accessoriesCampaign from "@/assets/store-accessories-visual.webp";
+import outdoorStore from "@/assets/store-outdoor.webp";
+import svcShopifyDevelopment from "@/assets/service-shopify-development.webp";
+import svcEmailMarketing from "@/assets/service-email.webp";
+import svcTiktokShop from "@/assets/service-tiktok-shop.webp";
+import svcWebsiteDesign from "@/assets/service-website-design.webp";
+import svcProductListingOptimization from "@/assets/service-product-listing-optimization.webp";
+import svcSeo from "@/assets/service-seo.webp";
+import svcWebsiteDesignOptimization from "@/assets/service-website-design-optimization.webp";
+import svcPlatformIntegration from "@/assets/service-platform-integration.webp";
+import svcSocialMediaMarketing from "@/assets/service-social-posts.webp";
 
 /**
  * All editable site content lives here: contact details, services, sample
@@ -88,7 +88,7 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "shopify-development",
-    image: svcShopifyDevelopment.url,
+    image: svcShopifyDevelopment,
     imageAlt: "Sample online store for a fictional skincare brand on a laptop and a phone",
     name: "Shopify Development",
     icon: ShoppingBag,
@@ -112,7 +112,7 @@ export const services: Service[] = [
   },
   {
     slug: "email-marketing",
-    image: svcEmailMarketing.url,
+    image: svcEmailMarketing,
     imageAlt: "Sample welcome email for a fictional coffee brand on a phone",
     name: "Email Marketing",
     icon: Mail,
@@ -136,7 +136,7 @@ export const services: Service[] = [
   },
   {
     slug: "tiktok-shop",
-    image: svcTiktokShop.url,
+    image: svcTiktokShop,
     imageAlt:
       "Sample shopping video for a fictional water bottle, filmed on a phone with a ring light",
     name: "TikTok Shop Management",
@@ -161,7 +161,7 @@ export const services: Service[] = [
   },
   {
     slug: "website-design",
-    image: svcWebsiteDesign.url,
+    image: svcWebsiteDesign,
     imageAlt:
       "Sample website for a fictional interior design studio on a desktop screen and a tablet",
     name: "Website Design",
@@ -186,7 +186,7 @@ export const services: Service[] = [
   },
   {
     slug: "product-listing-optimization",
-    image: svcProductListingOptimization.url,
+    image: svcProductListingOptimization,
     imageAlt:
       "Sample product page for a fictional running shoe on a laptop, beside the shoe and a camera",
     name: "Product Listing Optimization",
@@ -210,7 +210,7 @@ export const services: Service[] = [
   },
   {
     slug: "seo",
-    image: svcSeo.url,
+    image: svcSeo,
     imageAlt: "Sample search results page with a fictional leather bag shop at the top",
     name: "SEO",
     icon: Search,
@@ -233,7 +233,7 @@ export const services: Service[] = [
   },
   {
     slug: "website-design-optimization",
-    image: svcWebsiteDesignOptimization.url,
+    image: svcWebsiteDesignOptimization,
     imageAlt:
       "Sample before and after versions of a fictional candle shop's home page on two screens",
     name: "Website Design Optimization",
@@ -257,7 +257,7 @@ export const services: Service[] = [
   },
   {
     slug: "platform-integration",
-    image: svcPlatformIntegration.url,
+    image: svcPlatformIntegration,
     imageAlt:
       "Sample order and stock screens for a fictional shop beside a card reader, label printer and parcels",
     name: "Platform Integration",
@@ -281,7 +281,7 @@ export const services: Service[] = [
   },
   {
     slug: "social-media-marketing",
-    image: svcSocialMediaMarketing.url,
+    image: svcSocialMediaMarketing,
     imageAlt: "Sample social media profile for a fictional plant shop on a phone",
     name: "Social Media Marketing",
     icon: Share2,
@@ -347,7 +347,7 @@ export const projects: Project[] = [
     summary:
       "A soft, editorial Shopify storefront concept that guides shoppers from routine-building to checkout.",
     services: ["Shopify Development", "Website Design", "Email Marketing"],
-    image: skincareStore.url,
+    image: skincareStore,
     imageAlt: "Sample online store for a fictional skincare brand, shown on a laptop and a phone",
     challenge:
       "A skincare range with many similar products can overwhelm shoppers who are unsure which items suit them.",
@@ -361,8 +361,8 @@ export const projects: Project[] = [
     marketing:
       "A welcome sequence that introduces the range, plus replenishment reminders timed to product use.",
     gallery: [
-      { image: skincareShop.url, alt: "Sample product page for a serum on a phone for a fictional skincare brand", caption: "Store page" },
-      { image: skincareCampaign.url, alt: "Sample street poster for the serum launch for a fictional skincare brand", caption: "Campaign visual" },
+      { image: skincareShop, alt: "Sample product page for a serum on a phone for a fictional skincare brand", caption: "Store page" },
+      { image: skincareCampaign, alt: "Sample street poster for the serum launch for a fictional skincare brand", caption: "Campaign visual" },
     ],
     metrics: [
       { label: "Conversion rate", example: "+32%" },
@@ -379,7 +379,7 @@ export const projects: Project[] = [
     summary:
       "A launch concept pairing a bold storefront with TikTok Shop and creator-led social campaigns.",
     services: ["TikTok Shop Management", "Social Media Marketing", "Shopify Development"],
-    image: clothingStore.url,
+    image: clothingStore,
     imageAlt: "Sample online store for a fictional activewear clothing brand, shown on a desktop screen and a phone",
     challenge:
       "Activewear is a crowded category, and new collections need attention quickly to build momentum.",
@@ -393,8 +393,8 @@ export const projects: Project[] = [
     marketing:
       "Creator collaborations and short-form video supported by paid social, with products available directly in TikTok Shop.",
     gallery: [
-      { image: clothingShop.url, alt: "Sample product page for leggings on a laptop for a fictional activewear brand", caption: "Store page" },
-      { image: clothingCampaign.url, alt: "Sample social media story for the new collection on a phone for a fictional activewear brand", caption: "Campaign visual" },
+      { image: clothingShop, alt: "Sample product page for leggings on a laptop for a fictional activewear brand", caption: "Store page" },
+      { image: clothingCampaign, alt: "Sample social media story for the new collection on a phone for a fictional activewear brand", caption: "Campaign visual" },
     ],
     metrics: [
       { label: "Customer engagement", example: "+58%" },
@@ -411,7 +411,7 @@ export const projects: Project[] = [
     summary:
       "A full-funnel concept covering product pages, email retention, and integrated reporting.",
     services: ["Email Marketing", "Product Listing Optimization", "Platform Integration"],
-    image: appliancesStore.url,
+    image: appliancesStore,
     imageAlt: "Sample online store for a fictional home appliances brand, shown on a laptop and a phone",
     challenge:
       "Direct-to-consumer brands often grow first-time sales but struggle to bring customers back.",
@@ -424,8 +424,8 @@ export const projects: Project[] = [
     ],
     marketing: "Post-purchase and win-back email flows, supported by a regular newsletter.",
     gallery: [
-      { image: appliancesShop.url, alt: "Sample product page for a coffee machine on a tablet for a fictional home appliances brand", caption: "Store page" },
-      { image: appliancesCampaign.url, alt: "Sample welcome email on a laptop and a phone for a fictional home appliances brand", caption: "Campaign visual" },
+      { image: appliancesShop, alt: "Sample product page for a coffee machine on a tablet for a fictional home appliances brand", caption: "Store page" },
+      { image: appliancesCampaign, alt: "Sample welcome email on a laptop and a phone for a fictional home appliances brand", caption: "Campaign visual" },
     ],
     metrics: [
       { label: "Email revenue", example: "+36%" },
@@ -442,7 +442,7 @@ export const projects: Project[] = [
     summary:
       "A search-led concept that restructures a large outdoor catalog so buyers find the right gear faster.",
     services: ["SEO", "Product Listing Optimization", "Website Design Optimization"],
-    image: outdoorStore.url,
+    image: outdoorStore,
     imageAlt: "Sample online store for a fictional outdoor gear shop, shown on a laptop and a phone",
     challenge:
       "Large technical catalogs are hard to browse, and product pages often miss the terms shoppers search for.",
@@ -456,8 +456,8 @@ export const projects: Project[] = [
     marketing:
       "Buying guides and seasonal content that answer common questions and link to products.",
     gallery: [
-      { image: outdoorShop.url, alt: "Sample product page for a tent on a phone for a fictional outdoor gear shop", caption: "Store page" },
-      { image: outdoorCampaign.url, alt: "Sample buying guide article on a laptop for a fictional outdoor gear shop", caption: "Campaign visual" },
+      { image: outdoorShop, alt: "Sample product page for a tent on a phone for a fictional outdoor gear shop", caption: "Store page" },
+      { image: outdoorCampaign, alt: "Sample buying guide article on a laptop for a fictional outdoor gear shop", caption: "Campaign visual" },
     ],
     metrics: [
       { label: "Organic traffic", example: "+67%" },
@@ -474,7 +474,7 @@ export const projects: Project[] = [
     summary:
       "A refined redesign concept that lets product photography lead and keeps the buying journey short.",
     services: ["Website Design", "Shopify Development", "Platform Integration"],
-    image: accessoriesStore.url,
+    image: accessoriesStore,
     imageAlt: "Sample online store for a fictional watch and accessories label, shown on a tablet and a phone",
     challenge:
       "Premium accessories need a site that feels as considered as the product, without slowing shoppers down.",
@@ -487,8 +487,8 @@ export const projects: Project[] = [
     ],
     marketing: "Seasonal gifting campaigns coordinated across email and social channels.",
     gallery: [
-      { image: accessoriesShop.url, alt: "Sample product page for a wristwatch on a phone for a fictional watch and accessories label", caption: "Store page" },
-      { image: accessoriesCampaign.url, alt: "Sample poster for the gifting collection in a shopping arcade for a fictional watch and accessories label", caption: "Campaign visual" },
+      { image: accessoriesShop, alt: "Sample product page for a wristwatch on a phone for a fictional watch and accessories label", caption: "Store page" },
+      { image: accessoriesCampaign, alt: "Sample poster for the gifting collection in a shopping arcade for a fictional watch and accessories label", caption: "Campaign visual" },
     ],
     metrics: [
       { label: "Conversion rate", example: "+27%" },

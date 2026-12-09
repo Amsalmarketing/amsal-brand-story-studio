@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { BarChart3, Eye, Lightbulb, Sprout } from "lucide-react";
 
-import aboutAsset from "@/assets/about-team-store.jpg.asset.json";
+import aboutAsset from "@/assets/about-team-store.webp";
 import { btn } from "@/components/site/buttons";
 import { Reveal } from "@/components/site/Reveal";
 import { Container, CtaBand, PageHero, SectionHeading } from "@/components/site/sections";
@@ -68,7 +68,7 @@ function About() {
         <Container className="grid items-center gap-14 lg:grid-cols-2">
           <Reveal>
             <img
-              src={aboutAsset.url}
+              src={aboutAsset}
               alt="Three people at a table looking at a sample online store for a fictional pet, home and garden shop on a laptop and a phone"
               width={1536}
               height={1024}
