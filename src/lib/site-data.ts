@@ -11,11 +11,11 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import beauty from "@/assets/work-beauty.jpg.asset.json";
-import dtc from "@/assets/work-dtc.jpg.asset.json";
-import fashion from "@/assets/work-fashion.jpg.asset.json";
-import fitness from "@/assets/work-fitness.jpg.asset.json";
-import outdoor from "@/assets/work-outdoor.jpg.asset.json";
+import skincareStore from "@/assets/store-skincare.jpg.asset.json";
+import appliancesStore from "@/assets/store-appliances.jpg.asset.json";
+import accessoriesStore from "@/assets/store-accessories.jpg.asset.json";
+import clothingStore from "@/assets/store-clothing.jpg.asset.json";
+import outdoorStore from "@/assets/store-outdoor.jpg.asset.json";
 import svcShopifyDevelopment from "@/assets/service-shopify-development.jpg.asset.json";
 import svcEmailMarketing from "@/assets/service-email-marketing.jpg.asset.json";
 import svcTiktokShop from "@/assets/service-tiktok-shop.jpg.asset.json";
@@ -336,8 +336,8 @@ export const projects: Project[] = [
     summary:
       "A soft, editorial Shopify storefront concept that guides shoppers from routine-building to checkout.",
     services: ["Shopify Development", "Website Design", "Email Marketing"],
-    image: beauty.url,
-    imageAlt: "Minimal skincare bottles and jars on a blush backdrop",
+    image: skincareStore.url,
+    imageAlt: "Sample online store for a fictional skincare brand, shown on a laptop and a phone",
     challenge:
       "A skincare range with many similar products can overwhelm shoppers who are unsure which items suit them.",
     strategy:
@@ -360,8 +360,8 @@ export const projects: Project[] = [
     summary:
       "A launch concept pairing a bold storefront with TikTok Shop and creator-led social campaigns.",
     services: ["TikTok Shop Management", "Social Media Marketing", "Shopify Development"],
-    image: fitness.url,
-    imageAlt: "Athlete in navy performance wear stretching in a concrete gym",
+    image: clothingStore.url,
+    imageAlt: "Sample online store for a fictional activewear clothing brand, shown on a desktop screen and a phone",
     challenge:
       "Activewear is a crowded category, and new collections need attention quickly to build momentum.",
     strategy:
@@ -376,6 +376,29 @@ export const projects: Project[] = [
     metrics: ["Customer engagement", "Product visibility", "Conversion rate"],
   },
   {
+    slug: "dtc-home-goods-growth",
+    title: "A Direct-to-Consumer Growth Plan",
+    industry: "Home appliances",
+    brandType: "Home appliances brand",
+    filters: ["E-commerce", "Marketing", "Product Optimization"],
+    summary:
+      "A full-funnel concept covering product pages, email retention, and integrated reporting.",
+    services: ["Email Marketing", "Product Listing Optimization", "Platform Integration"],
+    image: appliancesStore.url,
+    imageAlt: "Sample online store for a fictional home appliances brand, shown on a laptop and a phone",
+    challenge:
+      "Direct-to-consumer brands often grow first-time sales but struggle to bring customers back.",
+    strategy:
+      "Strengthen product pages, then build retention through email and a clear view of customer data.",
+    improvements: [
+      "Benefit-led product content and imagery",
+      "Post-purchase experience and reorder prompts",
+      "Unified reporting across store, email, and ads",
+    ],
+    marketing: "Post-purchase and win-back email flows, supported by a regular newsletter.",
+    metrics: ["Email revenue", "Conversion rate", "Organic traffic"],
+  },
+  {
     slug: "outdoor-gear-seo",
     title: "Outdoor Gear, Easier to Find",
     industry: "Outdoor and lifestyle",
@@ -384,8 +407,8 @@ export const projects: Project[] = [
     summary:
       "A search-led concept that restructures a large outdoor catalog so buyers find the right gear faster.",
     services: ["SEO", "Product Listing Optimization", "Website Design Optimization"],
-    image: outdoor.url,
-    imageAlt: "Hiker with a backpack on a misty mountain ridge at dawn",
+    image: outdoorStore.url,
+    imageAlt: "Sample online store for a fictional outdoor gear shop, shown on a laptop and a phone",
     challenge:
       "Large technical catalogs are hard to browse, and product pages often miss the terms shoppers search for.",
     strategy:
@@ -408,8 +431,8 @@ export const projects: Project[] = [
     summary:
       "A refined redesign concept that lets product photography lead and keeps the buying journey short.",
     services: ["Website Design", "Shopify Development", "Platform Integration"],
-    image: fashion.url,
-    imageAlt: "Minimal wristwatch with a leather strap beside a leather wallet",
+    image: accessoriesStore.url,
+    imageAlt: "Sample online store for a fictional watch and accessories label, shown on a tablet and a phone",
     challenge:
       "Premium accessories need a site that feels as considered as the product, without slowing shoppers down.",
     strategy:
@@ -421,29 +444,6 @@ export const projects: Project[] = [
     ],
     marketing: "Seasonal gifting campaigns coordinated across email and social channels.",
     metrics: ["Conversion rate", "Customer engagement", "Email revenue"],
-  },
-  {
-    slug: "dtc-home-goods-growth",
-    title: "A Direct-to-Consumer Growth Plan",
-    industry: "Direct-to-consumer products",
-    brandType: "Home goods brand",
-    filters: ["E-commerce", "Marketing", "Product Optimization"],
-    summary:
-      "A full-funnel concept covering product pages, email retention, and integrated reporting.",
-    services: ["Email Marketing", "Product Listing Optimization", "Platform Integration"],
-    image: dtc.url,
-    imageAlt: "Hands opening a cream box of neatly wrapped home goods",
-    challenge:
-      "Direct-to-consumer brands often grow first-time sales but struggle to bring customers back.",
-    strategy:
-      "Strengthen product pages, then build retention through email and a clear view of customer data.",
-    improvements: [
-      "Benefit-led product content and imagery",
-      "Post-purchase experience and reorder prompts",
-      "Unified reporting across store, email, and ads",
-    ],
-    marketing: "Post-purchase and win-back email flows, supported by a regular newsletter.",
-    metrics: ["Email revenue", "Conversion rate", "Organic traffic"],
   },
 ];
 
