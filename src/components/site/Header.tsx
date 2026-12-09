@@ -17,13 +17,13 @@ export function Header() {
           <Logo />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-7 xl:flex">
+        <nav aria-label="Main" className="hidden items-center gap-4 md:flex lg:gap-6 xl:gap-7">
           {navLinks.map((l) => (
             <Link
               key={l.to}
               to={l.to}
               activeOptions={{ exact: l.to === "/" }}
-              className="relative py-2 text-sm font-medium text-primary/75 transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-primary hover:after:scale-x-100 data-[status=active]:text-primary data-[status=active]:after:scale-x-100"
+              className="relative py-2 text-sm whitespace-nowrap font-medium text-primary/75 transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-primary hover:after:scale-x-100 data-[status=active]:text-primary data-[status=active]:after:scale-x-100"
             >
               {l.label}
             </Link>
@@ -31,12 +31,12 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link to="/contact" className={`${btn.navy} px-5 py-3 max-sm:hidden`}>
+          <Link to="/contact" className={`${btn.navy} px-5 py-3 max-sm:hidden md:max-xl:hidden`}>
             Book a Consultation
           </Link>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
-              className="inline-flex size-11 items-center justify-center rounded-sm border border-border text-primary xl:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-sm border border-border text-primary md:hidden"
               aria-label="Open menu"
             >
               <Menu className="size-5" aria-hidden="true" />
