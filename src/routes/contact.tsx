@@ -1,7 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
-import { CheckCircle2, Clock, Facebook, Instagram, Linkedin, Mail, Phone } from "lucide-react";
+import { CheckCircle2, Clock, Mail, Phone } from "lucide-react";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
 
 import { btn } from "@/components/site/buttons";
@@ -313,21 +313,6 @@ function Contact() {
                   {site.hours}
                 </li>
               </ul>
-              <div className="mt-8 h-px bg-gold/40" aria-hidden="true" />
-              <p className="eyebrow mt-8 text-gold">Social</p>
-              <div className="mt-4 flex gap-3 text-primary-foreground/60">
-                {[Instagram, Facebook, Linkedin].map((Icon, i) => (
-                  <span
-                    key={i}
-                    className="flex size-10 items-center justify-center border border-primary-foreground/20"
-                  >
-                    <Icon className="size-4" aria-hidden="true" />
-                  </span>
-                ))}
-              </div>
-              <p className="mt-3 text-sm text-primary-foreground/60">
-                Social media links to be added.
-              </p>
             </div>
             <div className="rounded-md bg-surface p-8 md:p-10">
               <h2 className="text-2xl text-primary">Prefer to talk it through?</h2>
