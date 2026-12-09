@@ -45,10 +45,9 @@ export const site = {
   tagline: "We Build, Optimize, and Grow E-commerce Brands.",
   footerLine: "AMSAL Marketing — Building better digital experiences for growing brands.",
   email: "amsalmarketing01@gmail.com",
-  // Placeholders until the owner supplies the real details.
-  phone: "Phone number to be added",
-  location: "Location to be added",
-  hours: "Business hours to be added",
+  phone: "+44 7411 345283",
+  phoneHref: "tel:+447411345283",
+  hours: "Available 24 hours",
 };
 
 export const navLinks = [

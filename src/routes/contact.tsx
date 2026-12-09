@@ -1,7 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
-import { CheckCircle2, Clock, Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { CheckCircle2, Clock, Facebook, Instagram, Linkedin, Mail, Phone } from "lucide-react";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
 
 import { btn } from "@/components/site/buttons";
@@ -304,11 +304,9 @@ function Contact() {
                 </li>
                 <li className="flex items-start gap-4">
                   <Phone className="mt-1 size-5 shrink-0 text-gold" aria-hidden="true" />
-                  {site.phone}
-                </li>
-                <li className="flex items-start gap-4">
-                  <MapPin className="mt-1 size-5 shrink-0 text-gold" aria-hidden="true" />
-                  {site.location}
+                  <a href={site.phoneHref} className="hover:text-gold">
+                    {site.phone}
+                  </a>
                 </li>
                 <li className="flex items-start gap-4">
                   <Clock className="mt-1 size-5 shrink-0 text-gold" aria-hidden="true" />
