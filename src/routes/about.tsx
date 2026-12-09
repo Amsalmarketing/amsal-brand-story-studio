@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { BarChart3, Eye, Lightbulb, Sprout } from "lucide-react";
 
-import aboutAsset from "@/assets/about.jpg.asset.json";
+import aboutAsset from "@/assets/about-store.jpg.asset.json";
 import { btn } from "@/components/site/buttons";
 import { Reveal } from "@/components/site/Reveal";
 import { Container, CtaBand, PageHero, SectionHeading } from "@/components/site/sections";
@@ -69,7 +69,7 @@ function About() {
           <Reveal>
             <img
               src={aboutAsset.url}
-              alt="A team reviewing online store designs together in a bright workspace"
+              alt="Sample online store for a fictional pet, home and garden shop, shown on a desktop screen and a tablet"
               width={1536}
               height={1024}
               fetchPriority="high"
