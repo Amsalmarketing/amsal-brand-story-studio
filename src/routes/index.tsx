@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Compass, Layers, Target, TrendingUp } from "lucide-react";
 
-import heroAsset from "@/assets/hero.jpg.asset.json";
+import heroAsset from "@/assets/hero-store.jpg.asset.json";
 import { btn, textLink } from "@/components/site/buttons";
 import { Reveal } from "@/components/site/Reveal";
 import { Container, CtaBand, SampleNote, SectionHeading } from "@/components/site/sections";
@@ -87,7 +87,7 @@ function Index() {
             />
             <img
               src={heroAsset.url}
-              alt="Laptop and phone showing an elegant online store, surrounded by navy and gold packaging"
+              alt="Sample online store for a fictional homeware shop, shown on a laptop and a phone"
               width={1152}
               height={1440}
               fetchPriority="high"
