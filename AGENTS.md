@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All editable site copy and lists (contact details, services, projects, testimonials, form options) live in `src/lib/site-data.ts`; pages read from it. Why: one place to update content.
+- Shared layout pieces live in `src/components/site/` (Header, Footer, sections, buttons, Reveal); CTA styles come from `btn` in `buttons.ts`. Why: consistent look across pages.
+- Form submissions go through server functions in `src/lib/inquiry.functions.ts`, validated by `src/lib/inquiry.schema.ts`, inserted with the visitor-level client in `supabase-public.server.ts` (insert-only access rules, no reads). Why: submissions must be stored and never readable by visitors.
+- Server-shared option lists stay in files without icon or image imports (`site-data-options.ts`). Why: keeps server code free of UI assets.
+- Sample projects, results and testimonials must stay visibly labeled as samples/placeholders until real ones are supplied. Why: owner forbids invented client results.
