@@ -114,16 +114,16 @@ function CaseStudy() {
         <Container>
           <h2 className="text-4xl text-primary md:text-5xl">Results</h2>
           <p className="mt-4 max-w-xl text-muted-foreground">
-            Measurable outcomes appear here once verified figures are available.
+            The figures below are examples that show how results are reported. They are not real
+            client results and will be replaced with verified figures.
           </p>
-          <div className="mt-12 grid gap-6 sm:grid-cols-3">
+          <SampleNote className="mt-6">Example figures — not real client results</SampleNote>
+          <div className="mt-10 grid gap-6 sm:grid-cols-3">
             {p.metrics.map((m) => (
-              <div key={m} className="rounded-md bg-background p-8">
-                <p className="font-display text-6xl text-gold-deep" aria-hidden="true">
-                  —
-                </p>
-                <p className="mt-4 text-xl font-semibold text-primary">{m}</p>
-                <p className="mt-1 text-sm text-muted-foreground">Verified figure to be added</p>
+              <div key={m.label} className="rounded-md bg-background p-8">
+                <p className="font-display text-6xl text-gold-deep">{m.example}</p>
+                <p className="mt-4 text-xl font-semibold text-primary">{m.label}</p>
+                <p className="mt-1 text-sm text-muted-foreground">Example figure, not a client result</p>
               </div>
             ))}
           </div>
@@ -143,7 +143,7 @@ function CaseStudy() {
           </Reveal>
 
           <h2 className="mt-20 text-3xl text-primary md:text-4xl">Project gallery</h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-3">
+          <div className="mt-8 grid items-start gap-6 sm:grid-cols-3">
             <img
               src={p.image}
               alt={p.imageAlt}
@@ -152,13 +152,20 @@ function CaseStudy() {
               loading="lazy"
               className="aspect-[4/3] w-full object-cover"
             />
-            {["Store screenshot to be added", "Campaign visual to be added"].map((label) => (
-              <div
-                key={label}
-                className="flex aspect-[4/3] items-center justify-center border border-dashed border-input bg-surface p-6 text-center text-sm text-muted-foreground"
-              >
-                {label}
-              </div>
+            {p.gallery.map((g) => (
+              <figure key={g.image}>
+                <img
+                  src={g.image}
+                  alt={g.alt}
+                  width={1472}
+                  height={1104}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <figcaption className="mt-3 text-sm text-muted-foreground">
+                  {g.caption} · sample
+                </figcaption>
+              </figure>
             ))}
           </div>
         </Container>

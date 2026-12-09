@@ -15,6 +15,16 @@ import skincareStore from "@/assets/store-skincare.jpg.asset.json";
 import appliancesStore from "@/assets/store-appliances.jpg.asset.json";
 import accessoriesStore from "@/assets/store-accessories.jpg.asset.json";
 import clothingStore from "@/assets/store-clothing.jpg.asset.json";
+import skincareShop from "@/assets/store-skincare-shop.jpg.asset.json";
+import skincareCampaign from "@/assets/store-skincare-campaign.jpg.asset.json";
+import clothingShop from "@/assets/store-clothing-shop.jpg.asset.json";
+import clothingCampaign from "@/assets/store-clothing-campaign.jpg.asset.json";
+import appliancesShop from "@/assets/store-appliances-shop.jpg.asset.json";
+import appliancesCampaign from "@/assets/store-appliances-campaign.jpg.asset.json";
+import outdoorShop from "@/assets/store-outdoor-shop.jpg.asset.json";
+import outdoorCampaign from "@/assets/store-outdoor-campaign.jpg.asset.json";
+import accessoriesShop from "@/assets/store-accessories-shop.jpg.asset.json";
+import accessoriesCampaign from "@/assets/store-accessories-campaign.jpg.asset.json";
 import outdoorStore from "@/assets/store-outdoor.jpg.asset.json";
 import svcShopifyDevelopment from "@/assets/service-shopify-development.jpg.asset.json";
 import svcEmailMarketing from "@/assets/service-email-marketing.jpg.asset.json";
@@ -318,8 +328,10 @@ export type Project = {
   strategy: string;
   improvements: string[];
   marketing: string;
-  /** Metric names only: verified figures are added once real results exist. */
-  metrics: string[];
+  /** Extra sample pictures: another store page and a campaign visual. */
+  gallery: { image: string; alt: string; caption: string }[];
+  /** Example figures only, always shown with an "example" label. Replace with verified client figures. */
+  metrics: { label: string; example: string }[];
 };
 
 /**
@@ -349,7 +361,15 @@ export const projects: Project[] = [
     ],
     marketing:
       "A welcome sequence that introduces the range, plus replenishment reminders timed to product use.",
-    metrics: ["Conversion rate", "Email revenue", "Website speed"],
+    gallery: [
+      { image: skincareShop.url, alt: "Sample product page for a serum on a phone for a fictional skincare brand", caption: "Store page" },
+      { image: skincareCampaign.url, alt: "Sample street poster for the serum launch for a fictional skincare brand", caption: "Campaign visual" },
+    ],
+    metrics: [
+      { label: "Conversion rate", example: "+32%" },
+      { label: "Email revenue", example: "+41%" },
+      { label: "Website speed", example: "1.8s" },
+    ],
   },
   {
     slug: "fitness-apparel-launch",
@@ -373,7 +393,15 @@ export const projects: Project[] = [
     ],
     marketing:
       "Creator collaborations and short-form video supported by paid social, with products available directly in TikTok Shop.",
-    metrics: ["Customer engagement", "Product visibility", "Conversion rate"],
+    gallery: [
+      { image: clothingShop.url, alt: "Sample product page for leggings on a laptop for a fictional activewear brand", caption: "Store page" },
+      { image: clothingCampaign.url, alt: "Sample social media story for the new collection on a phone for a fictional activewear brand", caption: "Campaign visual" },
+    ],
+    metrics: [
+      { label: "Customer engagement", example: "+58%" },
+      { label: "Product visibility", example: "+46%" },
+      { label: "Conversion rate", example: "+24%" },
+    ],
   },
   {
     slug: "dtc-home-goods-growth",
@@ -396,7 +424,15 @@ export const projects: Project[] = [
       "Unified reporting across store, email, and ads",
     ],
     marketing: "Post-purchase and win-back email flows, supported by a regular newsletter.",
-    metrics: ["Email revenue", "Conversion rate", "Organic traffic"],
+    gallery: [
+      { image: appliancesShop.url, alt: "Sample product page for a coffee machine on a tablet for a fictional home appliances brand", caption: "Store page" },
+      { image: appliancesCampaign.url, alt: "Sample welcome email on a laptop and a phone for a fictional home appliances brand", caption: "Campaign visual" },
+    ],
+    metrics: [
+      { label: "Email revenue", example: "+36%" },
+      { label: "Conversion rate", example: "+19%" },
+      { label: "Organic traffic", example: "+44%" },
+    ],
   },
   {
     slug: "outdoor-gear-seo",
@@ -420,7 +456,15 @@ export const projects: Project[] = [
     ],
     marketing:
       "Buying guides and seasonal content that answer common questions and link to products.",
-    metrics: ["Organic traffic", "Product visibility", "Website speed"],
+    gallery: [
+      { image: outdoorShop.url, alt: "Sample product page for a tent on a phone for a fictional outdoor gear shop", caption: "Store page" },
+      { image: outdoorCampaign.url, alt: "Sample buying guide article on a laptop for a fictional outdoor gear shop", caption: "Campaign visual" },
+    ],
+    metrics: [
+      { label: "Organic traffic", example: "+67%" },
+      { label: "Product visibility", example: "+52%" },
+      { label: "Website speed", example: "2.1s" },
+    ],
   },
   {
     slug: "fashion-accessories-redesign",
@@ -443,7 +487,15 @@ export const projects: Project[] = [
       "Connected email, payment, and analytics tools",
     ],
     marketing: "Seasonal gifting campaigns coordinated across email and social channels.",
-    metrics: ["Conversion rate", "Customer engagement", "Email revenue"],
+    gallery: [
+      { image: accessoriesShop.url, alt: "Sample product page for a wristwatch on a phone for a fictional watch and accessories label", caption: "Store page" },
+      { image: accessoriesCampaign.url, alt: "Sample poster for the gifting collection in a shopping arcade for a fictional watch and accessories label", caption: "Campaign visual" },
+    ],
+    metrics: [
+      { label: "Conversion rate", example: "+27%" },
+      { label: "Customer engagement", example: "+45%" },
+      { label: "Email revenue", example: "+33%" },
+    ],
   },
 ];
 
