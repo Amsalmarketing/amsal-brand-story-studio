@@ -60,7 +60,8 @@ function Index() {
               Your E-commerce Growth Partner
             </p>
             <h1 className="mt-7 text-5xl sm:text-6xl lg:text-7xl">
-              We Build, Optimize, and Grow <em className="whitespace-nowrap text-gold">E-commerce</em> Brands.
+              We Build, Optimize, and Grow{" "}
+              <em className="whitespace-nowrap text-gold">E-commerce</em> Brands.
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-primary-foreground/75">
               AMSAL Marketing helps ambitious businesses create high-performing online stores,
@@ -130,26 +131,41 @@ function Index() {
           <div className="mt-16 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s, i) => (
               <Reveal key={s.slug} delay={(i % 3) * 80} className="bg-background">
-                <article className="group flex h-full flex-col p-8 transition-colors duration-300 hover:bg-surface md:p-10">
-                  <s.icon
-                    className="size-8 text-gold transition-transform duration-300 group-hover:-translate-y-1"
-                    strokeWidth={1.4}
-                    aria-hidden="true"
-                  />
-                  <h3 className="mt-6 text-2xl text-primary">{s.name}</h3>
-                  <p className="mt-3 flex-1 leading-relaxed text-muted-foreground">{s.short}</p>
-                  <Link
-                    to="/services"
-                    hash={s.slug}
-                    className={`${textLink} mt-6`}
-                    aria-label={`Learn more about ${s.name}`}
-                  >
-                    Learn More
-                    <ArrowRight
-                      className="size-4 text-gold-deep transition-transform group-hover:translate-x-1"
+                <article className="group flex h-full flex-col transition-colors duration-300 hover:bg-surface">
+                  <div className="relative overflow-hidden">
+                    <img
+                      src={s.image}
+                      alt={s.imageAlt}
+                      width={1536}
+                      height={1024}
+                      loading="lazy"
+                      className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <span className="absolute left-3 top-3 rounded-sm bg-primary/85 px-2 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary-foreground">
+                      Sample
+                    </span>
+                  </div>
+                  <div className="flex flex-1 flex-col p-8 md:p-10">
+                    <s.icon
+                      className="size-8 text-gold transition-transform duration-300 group-hover:-translate-y-1"
+                      strokeWidth={1.4}
                       aria-hidden="true"
                     />
-                  </Link>
+                    <h3 className="mt-6 text-2xl text-primary">{s.name}</h3>
+                    <p className="mt-3 flex-1 leading-relaxed text-muted-foreground">{s.short}</p>
+                    <Link
+                      to="/services"
+                      hash={s.slug}
+                      className={`${textLink} mt-6`}
+                      aria-label={`Learn more about ${s.name}`}
+                    >
+                      Learn More
+                      <ArrowRight
+                        className="size-4 text-gold-deep transition-transform group-hover:translate-x-1"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </div>
                 </article>
               </Reveal>
             ))}

@@ -16,6 +16,15 @@ import dtc from "@/assets/work-dtc.jpg.asset.json";
 import fashion from "@/assets/work-fashion.jpg.asset.json";
 import fitness from "@/assets/work-fitness.jpg.asset.json";
 import outdoor from "@/assets/work-outdoor.jpg.asset.json";
+import svcShopifyDevelopment from "@/assets/service-shopify-development.jpg.asset.json";
+import svcEmailMarketing from "@/assets/service-email-marketing.jpg.asset.json";
+import svcTiktokShop from "@/assets/service-tiktok-shop.jpg.asset.json";
+import svcWebsiteDesign from "@/assets/service-website-design.jpg.asset.json";
+import svcProductListingOptimization from "@/assets/service-product-listing-optimization.jpg.asset.json";
+import svcSeo from "@/assets/service-seo.jpg.asset.json";
+import svcWebsiteDesignOptimization from "@/assets/service-website-design-optimization.jpg.asset.json";
+import svcPlatformIntegration from "@/assets/service-platform-integration.jpg.asset.json";
+import svcSocialMediaMarketing from "@/assets/service-social-media-marketing.jpg.asset.json";
 
 /**
  * All editable site content lives here: contact details, services, sample
@@ -57,6 +66,9 @@ export type Service = {
   slug: string;
   name: string;
   icon: LucideIcon;
+  /** Sample picture with a fictional brand, not client work. */
+  image: string;
+  imageAlt: string;
   short: string;
   overview: string;
   benefits: string[];
@@ -67,6 +79,8 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "shopify-development",
+    image: svcShopifyDevelopment.url,
+    imageAlt: "Sample online store for a fictional skincare brand on a laptop and a phone",
     name: "Shopify Development",
     icon: ShoppingBag,
     short:
@@ -89,6 +103,8 @@ export const services: Service[] = [
   },
   {
     slug: "email-marketing",
+    image: svcEmailMarketing.url,
+    imageAlt: "Sample welcome email for a fictional coffee brand on a phone",
     name: "Email Marketing",
     icon: Mail,
     short:
@@ -111,6 +127,9 @@ export const services: Service[] = [
   },
   {
     slug: "tiktok-shop",
+    image: svcTiktokShop.url,
+    imageAlt:
+      "Sample shopping video for a fictional water bottle, filmed on a phone with a ring light",
     name: "TikTok Shop Management",
     icon: Video,
     short:
@@ -133,6 +152,9 @@ export const services: Service[] = [
   },
   {
     slug: "website-design",
+    image: svcWebsiteDesign.url,
+    imageAlt:
+      "Sample website for a fictional interior design studio on a desktop screen and a tablet",
     name: "Website Design",
     icon: Palette,
     short:
@@ -150,10 +172,14 @@ export const services: Service[] = [
       "Reusable design components",
       "Design handover or build support",
     ],
-    ideal: "E-commerce brands, service businesses, and growing companies that need a stronger web presence.",
+    ideal:
+      "E-commerce brands, service businesses, and growing companies that need a stronger web presence.",
   },
   {
     slug: "product-listing-optimization",
+    image: svcProductListingOptimization.url,
+    imageAlt:
+      "Sample product page for a fictional running shoe on a laptop, beside the shoe and a camera",
     name: "Product Listing Optimization",
     icon: ListChecks,
     short:
@@ -175,6 +201,8 @@ export const services: Service[] = [
   },
   {
     slug: "seo",
+    image: svcSeo.url,
+    imageAlt: "Sample search results page with a fictional leather bag shop at the top",
     name: "SEO",
     icon: Search,
     short:
@@ -196,6 +224,9 @@ export const services: Service[] = [
   },
   {
     slug: "website-design-optimization",
+    image: svcWebsiteDesignOptimization.url,
+    imageAlt:
+      "Sample before and after versions of a fictional candle shop's home page on two screens",
     name: "Website Design Optimization",
     icon: Gauge,
     short:
@@ -217,6 +248,9 @@ export const services: Service[] = [
   },
   {
     slug: "platform-integration",
+    image: svcPlatformIntegration.url,
+    imageAlt:
+      "Sample order and stock screens for a fictional shop beside a card reader, label printer and parcels",
     name: "Platform Integration",
     icon: Plug,
     short:
@@ -238,10 +272,11 @@ export const services: Service[] = [
   },
   {
     slug: "social-media-marketing",
+    image: svcSocialMediaMarketing.url,
+    imageAlt: "Sample social media profile for a fictional plant shop on a phone",
     name: "Social Media Marketing",
     icon: Share2,
-    short:
-      "Social content and campaigns with a clear purpose. Grow an engaged audience that buys.",
+    short: "Social content and campaigns with a clear purpose. Grow an engaged audience that buys.",
     overview:
       "Content strategy, social media planning, campaign management, audience growth, engagement, and paid social advertising support.",
     benefits: [
@@ -360,7 +395,8 @@ export const projects: Project[] = [
       "Rewritten product titles, descriptions, and specifications",
       "Faster category and product pages",
     ],
-    marketing: "Buying guides and seasonal content that answer common questions and link to products.",
+    marketing:
+      "Buying guides and seasonal content that answer common questions and link to products.",
     metrics: ["Organic traffic", "Product visibility", "Website speed"],
   },
   {

@@ -3,7 +3,7 @@ import { ArrowRight, Check } from "lucide-react";
 
 import { btn } from "@/components/site/buttons";
 import { Reveal } from "@/components/site/Reveal";
-import { Container, CtaBand, PageHero } from "@/components/site/sections";
+import { Container, CtaBand, PageHero, SampleNote } from "@/components/site/sections";
 import { seo } from "@/lib/seo";
 import { services } from "@/lib/site-data";
 
@@ -73,13 +73,29 @@ function Services() {
                     <ArrowRight className="size-4" aria-hidden="true" />
                   </Link>
                 </div>
-                <div className="grid gap-10 sm:grid-cols-2">
+                <div className="grid content-start gap-10 sm:grid-cols-2">
+                  <figure className="sm:col-span-2">
+                    <img
+                      src={s.image}
+                      alt={s.imageAlt}
+                      width={1536}
+                      height={1024}
+                      loading={i === 0 ? "eager" : "lazy"}
+                      className="aspect-[3/2] w-full object-cover"
+                    />
+                    <figcaption className="mt-3">
+                      <SampleNote>Sample picture with a made-up brand, not client work</SampleNote>
+                    </figcaption>
+                  </figure>
                   <div>
                     <h3 className="eyebrow font-sans text-gold-deep">Key Benefits</h3>
                     <ul className="mt-5 space-y-4">
                       {s.benefits.map((b) => (
                         <li key={b} className="flex gap-3 leading-relaxed text-primary">
-                          <Check className="mt-1 size-4 shrink-0 text-gold-deep" aria-hidden="true" />
+                          <Check
+                            className="mt-1 size-4 shrink-0 text-gold-deep"
+                            aria-hidden="true"
+                          />
                           {b}
                         </li>
                       ))}
