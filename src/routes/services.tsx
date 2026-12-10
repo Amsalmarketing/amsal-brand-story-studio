@@ -3,7 +3,7 @@ import { ArrowRight, Check } from "lucide-react";
 
 import { btn } from "@/components/site/buttons";
 import { Reveal } from "@/components/site/Reveal";
-import { Container, CtaBand, PageHero, SampleNote } from "@/components/site/sections";
+import { Container, CtaBand, PageHero } from "@/components/site/sections";
 import { seo } from "@/lib/seo";
 import { services } from "@/lib/site-data";
 
@@ -83,9 +83,6 @@ function Services() {
                       loading={i === 0 ? "eager" : "lazy"}
                       className="aspect-[3/2] w-full object-cover"
                     />
-                    <figcaption className="mt-3">
-                      <SampleNote>Sample picture with a made-up brand, not client work</SampleNote>
-                    </figcaption>
                   </figure>
                   <div>
                     <h3 className="eyebrow font-sans text-gold-deep">Key Benefits</h3>

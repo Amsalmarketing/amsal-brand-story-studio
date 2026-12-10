@@ -141,9 +141,6 @@ function Index() {
                       loading="lazy"
                       className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                    <span className="absolute left-3 top-3 rounded-sm bg-primary/85 px-2 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary-foreground">
-                      Sample
-                    </span>
                   </div>
                   <div className="flex flex-1 flex-col p-8 md:p-10">
                     <s.icon
