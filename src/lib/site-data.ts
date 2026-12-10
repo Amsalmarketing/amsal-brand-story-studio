@@ -555,7 +555,7 @@ export const testimonialSlots = [
 export { serviceOptions } from "./site-data-options";
 
 export const budgetOptions = [
-  "Under $2,500",
+  "$1,000 – $2,500",
   "$2,500 – $5,000",
   "$5,000 – $10,000",
   "$10,000+",
